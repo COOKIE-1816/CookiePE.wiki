@@ -1,0 +1,6 @@
+There are multiple ways to shut down computer. But...  
+In case of CookiePE you must shut it downby special way. 
+***
+You must **RIGHT-CLICK** on the desktop and select **SHUTDOWN** from **CONTEXT MENU** and then wait...
+***
+That's all :D
