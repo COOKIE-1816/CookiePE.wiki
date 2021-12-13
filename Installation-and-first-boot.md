@@ -7,7 +7,7 @@
 ```
 Filesystem: FAT
 ```
-* After installing CookiePE, reboot your computer
+* After installing CookiePE, create 100MB FAT partition on your USB. Then restart your computer.
 * When manufacturer logo appears, press key to open boot menu. _Follow your motherboard manual_
 * Select volume where you installed CookiePE and press Enter
 # First boot
