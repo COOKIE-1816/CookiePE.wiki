@@ -7,7 +7,7 @@ Now, we have CookiePE installed. Let's understand what we can see.
 4. PE Commander
 # Context menu
 If we right-click on the desktop, we can see context menu containing these items:
-* Shut down (to that later, it is important)
+* Shut down (to that later [here](https://github.com/COOKIE-1816/CookiePE/wiki/Shutting-down-your-computer-(IMPORTANT)), it is important)
 * View
 * Sort by
 * Refresh
