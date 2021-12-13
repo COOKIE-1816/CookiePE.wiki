@@ -8,3 +8,4 @@ Welcome to the CookiePE wiki!
 [Setup](https://github.com/COOKIE-1816/CookiePE/wiki/Setup)  
 [First look](https://github.com/COOKIE-1816/CookiePE/wiki/First-look)
 # VERY VERY VERY IMPORTANT ARTICLES
+[PREVENT LOSSING DATA ON SHUT DOWN!!!](https://github.com/COOKIE-1816/CookiePE/wiki/Shutting-down-your-computer-(IMPORTANT))
