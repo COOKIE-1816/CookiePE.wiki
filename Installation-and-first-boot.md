@@ -11,3 +11,6 @@ Filesystem: FAT
 * When manufacturer logo appears, press key to open boot menu. _Follow your motherboard manual_
 * Select volume where you installed CookiePE and press Enter
 # First boot
+After selecting boot device CookiePE will boot.  
+You will see "Loading files..." bar. That is process of copying files to RAM.  
+It will boot soon. Then, follow instructions in Setup article.
