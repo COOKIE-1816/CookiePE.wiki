@@ -35,4 +35,11 @@ Variable is a "core" of .cfg files.
 ```
 ## They're like this
 VARIABLE_NAME=VALUE
+
+## Example:
+ALPHABET=LEARN-IT-YOURSELF
+```
+If there are special characters (,.!@#$%^&*()/ spacebar tab), we cover value with `""`
+```
+EXAMPLE="Just Do It Like Here"
 ```
