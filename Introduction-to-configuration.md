@@ -23,3 +23,10 @@ Please, save unsaved work... This will restart your computer.
 configuration-apply -all
 ```
 # `.cfg` files
+![](https://github.com/COOKIE-1816/CookiePE/blob/main/dv45.png)
+## Comments
+Comments are text which is ignored by compiler. In CookiePE config it can be only single line.  
+They usually starts by `##`. Here is another example:
+```
+## To get help, execute X:\Windows\cpe\cPDq.exe ;)
+```
