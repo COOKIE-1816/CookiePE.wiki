@@ -17,3 +17,9 @@ cookieshell.exe
 configuration-change -f peconfig\\appearance0\appearance.cfg
 rem that file does not exist btw :)
 ```
+## Applying changes
+Please, save unsaved work... This will restart your computer.
+```
+configuration-apply -all
+```
+# `.cfg` files
