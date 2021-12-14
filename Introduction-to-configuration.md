@@ -30,3 +30,9 @@ They usually starts by `##`. Here is another example:
 ```
 ## To get help, execute X:\Windows\cpe\cPDq.exe ;)
 ```
+## Variables
+Variable is a "core" of .cfg files.
+```
+## They're like this
+VARIABLE_NAME=VALUE
+```
